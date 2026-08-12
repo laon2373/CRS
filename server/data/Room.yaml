@@ -1,0 +1,735 @@
+buildings:
+- name: "정보공학관"
+  rooms:
+    - number: "100호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "101호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "102호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "103호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "104호"
+      capacity: 30
+      equipment: ["TV"]
+    - number: "105호"
+      capacity: 40
+      equipment: ["빔 프로젝터"]
+    - number: "106호"
+      capacity: 50
+      equipment: ["PC"]
+    - number: "107호"
+      capacity: 60
+      equipment: ["마이크"]
+    - number: "108호"
+      capacity: 30
+      equipment: []
+    - number: "109호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "110호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "200호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "201호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "202호"
+      capacity: 60
+      equipment: ["PC", "TV"]
+    - number: "203호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "204호"
+      capacity: 40
+      equipment: ["TV"]
+    - number: "205호"
+      capacity: 50
+      equipment: ["빔 프로젝터"]
+    - number: "206호"
+      capacity: 60
+      equipment: ["PC"]
+    - number: "207호"
+      capacity: 30
+      equipment: ["마이크"]
+    - number: "208호"
+      capacity: 40
+      equipment: []
+    - number: "209호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "210호"
+      capacity: 60
+      equipment: ["PC", "TV"]
+    - number: "300호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "301호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "302호"
+      capacity: 30
+      equipment: ["PC", "TV"]
+    - number: "303호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "304호"
+      capacity: 50
+      equipment: ["TV"]
+    - number: "305호"
+      capacity: 60
+      equipment: ["빔 프로젝터"]
+    - number: "306호"
+      capacity: 30
+      equipment: ["PC"]
+    - number: "307호"
+      capacity: 40
+      equipment: ["마이크"]
+    - number: "308호"
+      capacity: 50
+      equipment: []
+    - number: "309호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "310호"
+      capacity: 30
+      equipment: ["PC", "TV"]
+    - number: "400호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "401호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "402호"
+      capacity: 40
+      equipment: ["PC", "TV"]
+    - number: "403호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "404호"
+      capacity: 60
+      equipment: ["TV"]
+    - number: "405호"
+      capacity: 30
+      equipment: ["빔 프로젝터"]
+    - number: "406호"
+      capacity: 40
+      equipment: ["PC"]
+    - number: "407호"
+      capacity: 50
+      equipment: ["마이크"]
+    - number: "408호"
+      capacity: 60
+      equipment: []
+    - number: "409호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "410호"
+      capacity: 40
+      equipment: ["PC", "TV"]
+    - number: "500호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "501호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "502호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "503호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "504호"
+      capacity: 30
+      equipment: ["TV"]
+    - number: "505호"
+      capacity: 40
+      equipment: ["빔 프로젝터"]
+    - number: "506호"
+      capacity: 50
+      equipment: ["PC"]
+    - number: "507호"
+      capacity: 60
+      equipment: ["마이크"]
+    - number: "508호"
+      capacity: 30
+      equipment: []
+    - number: "509호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "510호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "600호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "601호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "602호"
+      capacity: 60
+      equipment: ["PC", "TV"]
+    - number: "603호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "604호"
+      capacity: 40
+      equipment: ["TV"]
+    - number: "605호"
+      capacity: 50
+      equipment: ["빔 프로젝터"]
+    - number: "606호"
+      capacity: 60
+      equipment: ["PC"]
+    - number: "607호"
+      capacity: 30
+      equipment: ["마이크"]
+    - number: "608호"
+      capacity: 40
+      equipment: []
+    - number: "609호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "610호"
+      capacity: 60
+      equipment: ["PC", "TV"]
+    - number: "700호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "701호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "702호"
+      capacity: 30
+      equipment: ["PC", "TV"]
+    - number: "703호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "704호"
+      capacity: 50
+      equipment: ["TV"]
+    - number: "705호"
+      capacity: 60
+      equipment: ["빔 프로젝터"]
+    - number: "706호"
+      capacity: 30
+      equipment: ["PC"]
+    - number: "707호"
+      capacity: 40
+      equipment: ["마이크"]
+    - number: "708호"
+      capacity: 50
+      equipment: []
+    - number: "709호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "710호"
+      capacity: 30
+      equipment: ["PC", "TV"]
+    - number: "800호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "801호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "802호"
+      capacity: 40
+      equipment: ["PC", "TV"]
+    - number: "803호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "804호"
+      capacity: 60
+      equipment: ["TV"]
+    - number: "805호"
+      capacity: 30
+      equipment: ["빔 프로젝터"]
+    - number: "806호"
+      capacity: 40
+      equipment: ["PC"]
+    - number: "807호"
+      capacity: 50
+      equipment: ["마이크"]
+    - number: "808호"
+      capacity: 60
+      equipment: []
+    - number: "809호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "810호"
+      capacity: 40
+      equipment: ["PC", "TV"]
+    - number: "900호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "901호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "902호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "903호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "904호"
+      capacity: 30
+      equipment: ["TV"]
+    - number: "905호"
+      capacity: 40
+      equipment: ["빔 프로젝터"]
+    - number: "906호"
+      capacity: 50
+      equipment: ["PC"]
+    - number: "907호"
+      capacity: 60
+      equipment: ["마이크"]
+    - number: "908호"
+      capacity: 30
+      equipment: []
+    - number: "909호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "910호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+
+- name: "산학협력관"
+  rooms:
+    - number: "100호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "101호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "102호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "103호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "104호"
+      capacity: 30
+      equipment: ["TV"]
+    - number: "105호"
+      capacity: 40
+      equipment: ["빔 프로젝터"]
+    - number: "106호"
+      capacity: 50
+      equipment: ["PC"]
+    - number: "107호"
+      capacity: 60
+      equipment: ["마이크"]
+    - number: "108호"
+      capacity: 30
+      equipment: []
+    - number: "109호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "110호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "200호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "201호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "202호"
+      capacity: 60
+      equipment: ["PC", "TV"]
+    - number: "203호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "204호"
+      capacity: 40
+      equipment: ["TV"]
+    - number: "205호"
+      capacity: 50
+      equipment: ["빔 프로젝터"]
+    - number: "206호"
+      capacity: 60
+      equipment: ["PC"]
+    - number: "207호"
+      capacity: 30
+      equipment: ["마이크"]
+    - number: "208호"
+      capacity: 40
+      equipment: []
+    - number: "209호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "210호"
+      capacity: 60
+      equipment: ["PC", "TV"]
+    - number: "300호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "301호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "302호"
+      capacity: 30
+      equipment: ["PC", "TV"]
+    - number: "303호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "304호"
+      capacity: 50
+      equipment: ["TV"]
+    - number: "305호"
+      capacity: 60
+      equipment: ["빔 프로젝터"]
+    - number: "306호"
+      capacity: 30
+      equipment: ["PC"]
+    - number: "307호"
+      capacity: 40
+      equipment: ["마이크"]
+    - number: "308호"
+      capacity: 50
+      equipment: []
+    - number: "309호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "310호"
+      capacity: 30
+      equipment: ["PC", "TV"]
+    - number: "400호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "401호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "402호"
+      capacity: 40
+      equipment: ["PC", "TV"]
+    - number: "403호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "404호"
+      capacity: 60
+      equipment: ["TV"]
+    - number: "405호"
+      capacity: 30
+      equipment: ["빔 프로젝터"]
+    - number: "406호"
+      capacity: 40
+      equipment: ["PC"]
+    - number: "407호"
+      capacity: 50
+      equipment: ["마이크"]
+    - number: "408호"
+      capacity: 60
+      equipment: []
+    - number: "409호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "410호"
+      capacity: 40
+      equipment: ["PC", "TV"]
+    - number: "500호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "501호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "502호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "503호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "504호"
+      capacity: 30
+      equipment: ["TV"]
+    - number: "505호"
+      capacity: 40
+      equipment: ["빔 프로젝터"]
+    - number: "506호"
+      capacity: 50
+      equipment: ["PC"]
+    - number: "507호"
+      capacity: 60
+      equipment: ["마이크"]
+    - number: "508호"
+      capacity: 30
+      equipment: []
+    - number: "509호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "510호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "600호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "601호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "602호"
+      capacity: 60
+      equipment: ["PC", "TV"]
+    - number: "603호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "604호"
+      capacity: 40
+      equipment: ["TV"]
+    - number: "605호"
+      capacity: 50
+      equipment: ["빔 프로젝터"]
+    - number: "606호"
+      capacity: 60
+      equipment: ["PC"]
+    - number: "607호"
+      capacity: 30
+      equipment: ["마이크"]
+    - number: "608호"
+      capacity: 40
+      equipment: []
+    - number: "609호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "610호"
+      capacity: 60
+      equipment: ["PC", "TV"]
+    - number: "700호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "701호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "702호"
+      capacity: 30
+      equipment: ["PC", "TV"]
+    - number: "703호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "704호"
+      capacity: 50
+      equipment: ["TV"]
+    - number: "705호"
+      capacity: 60
+      equipment: ["빔 프로젝터"]
+    - number: "706호"
+      capacity: 30
+      equipment: ["PC"]
+    - number: "707호"
+      capacity: 40
+      equipment: ["마이크"]
+    - number: "708호"
+      capacity: 50
+      equipment: []
+    - number: "709호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "710호"
+      capacity: 30
+      equipment: ["PC", "TV"]
+    - number: "800호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "801호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "802호"
+      capacity: 40
+      equipment: ["PC", "TV"]
+    - number: "803호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "804호"
+      capacity: 60
+      equipment: ["TV"]
+    - number: "805호"
+      capacity: 30
+      equipment: ["빔 프로젝터"]
+    - number: "806호"
+      capacity: 40
+      equipment: ["PC"]
+    - number: "807호"
+      capacity: 50
+      equipment: ["마이크"]
+    - number: "808호"
+      capacity: 60
+      equipment: []
+    - number: "809호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "810호"
+      capacity: 40
+      equipment: ["PC", "TV"]
+
+- name: "창의관"
+  rooms:
+    - number: "100호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "101호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "102호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "103호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "104호"
+      capacity: 30
+      equipment: ["TV"]
+    - number: "105호"
+      capacity: 40
+      equipment: ["빔 프로젝터"]
+    - number: "106호"
+      capacity: 50
+      equipment: ["PC"]
+    - number: "107호"
+      capacity: 60
+      equipment: ["마이크"]
+    - number: "108호"
+      capacity: 30
+      equipment: []
+    - number: "109호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "110호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "200호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "201호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "202호"
+      capacity: 60
+      equipment: ["PC", "TV"]
+    - number: "203호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "204호"
+      capacity: 40
+      equipment: ["TV"]
+    - number: "205호"
+      capacity: 50
+      equipment: ["빔 프로젝터"]
+    - number: "206호"
+      capacity: 60
+      equipment: ["PC"]
+    - number: "207호"
+      capacity: 30
+      equipment: ["마이크"]
+    - number: "208호"
+      capacity: 40
+      equipment: []
+    - number: "209호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "210호"
+      capacity: 60
+      equipment: ["PC", "TV"]
+    - number: "300호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "301호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "302호"
+      capacity: 30
+      equipment: ["PC", "TV"]
+    - number: "303호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "304호"
+      capacity: 50
+      equipment: ["TV"]
+    - number: "305호"
+      capacity: 60
+      equipment: ["빔 프로젝터"]
+    - number: "306호"
+      capacity: 30
+      equipment: ["PC"]
+    - number: "307호"
+      capacity: 40
+      equipment: ["마이크"]
+    - number: "308호"
+      capacity: 50
+      equipment: []
+    - number: "309호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "310호"
+      capacity: 30
+      equipment: ["PC", "TV"]
+    - number: "400호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "401호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "402호"
+      capacity: 40
+      equipment: ["PC", "TV"]
+    - number: "403호"
+      capacity: 50
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "404호"
+      capacity: 60
+      equipment: ["TV"]
+    - number: "405호"
+      capacity: 30
+      equipment: ["빔 프로젝터"]
+    - number: "406호"
+      capacity: 40
+      equipment: ["PC"]
+    - number: "407호"
+      capacity: 50
+      equipment: ["마이크"]
+    - number: "408호"
+      capacity: 60
+      equipment: []
+    - number: "409호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "410호"
+      capacity: 40
+      equipment: ["PC", "TV"]
+    - number: "500호"
+      capacity: 30
+      equipment: ["빔 프로젝터", "PC", "마이크"]
+    - number: "501호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "502호"
+      capacity: 50
+      equipment: ["PC", "TV"]
+    - number: "503호"
+      capacity: 60
+      equipment: ["빔 프로젝터", "마이크"]
+    - number: "504호"
+      capacity: 30
+      equipment: ["TV"]
+    - number: "505호"
+      capacity: 40
+      equipment: ["빔 프로젝터"]
+    - number: "506호"
+      capacity: 50
+      equipment: ["PC"]
+    - number: "507호"
+      capacity: 60
+      equipment: ["마이크"]
+    - number: "508호"
+      capacity: 30
+      equipment: []
+    - number: "509호"
+      capacity: 40
+      equipment: ["빔 프로젝터", "PC"]
+    - number: "510호"
+      capacity: 50
+      equipment: ["PC", "TV"]

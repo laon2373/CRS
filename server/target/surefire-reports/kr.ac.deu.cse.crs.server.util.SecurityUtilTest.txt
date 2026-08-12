@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: kr.ac.deu.cse.crs.server.util.SecurityUtilTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in kr.ac.deu.cse.crs.server.util.SecurityUtilTest

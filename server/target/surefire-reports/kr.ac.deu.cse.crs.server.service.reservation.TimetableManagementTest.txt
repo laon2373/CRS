@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: kr.ac.deu.cse.crs.server.service.reservation.TimetableManagementTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in kr.ac.deu.cse.crs.server.service.reservation.TimetableManagementTest

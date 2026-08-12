@@ -1,0 +1,15 @@
+kr\ac\deu\cse\crs\server\persistence\BackupRecoveryIntegrationTest.class
+kr\ac\deu\cse\crs\server\service\auth\SignUpValidatorTest.class
+kr\ac\deu\cse\crs\server\service\reservation\StudentReservationTest.class
+kr\ac\deu\cse\crs\server\service\reservation\TimetableManagementTest.class
+kr\ac\deu\cse\crs\server\persistence\YamlFileHandlerTest.class
+kr\ac\deu\cse\crs\server\service\reservation\ReservationApprovalTest.class
+kr\ac\deu\cse\crs\server\persistence\YamlSchoolMemberRepositoryTest.class
+kr\ac\deu\cse\crs\server\util\SecurityUtilTest.class
+kr\ac\deu\cse\crs\server\persistence\YamlReservationRepositoryTest.class
+kr\ac\deu\cse\crs\server\service\reservation\ReservationForcedCancelIntegrationTest.class
+kr\ac\deu\cse\crs\server\persistence\YamlFileHandlerTest$TestData.class
+kr\ac\deu\cse\crs\server\persistence\SearchRoomTest.class
+kr\ac\deu\cse\crs\server\network\ClientSessionTest.class
+kr\ac\deu\cse\crs\server\service\auth\AuthServiceTest.class
+kr\ac\deu\cse\crs\server\service\reservation\ProfessorReservationTest.class

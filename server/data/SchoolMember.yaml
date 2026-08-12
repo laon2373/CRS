@@ -1,0 +1,196 @@
+# 강의실 예약 시스템 - 학교 구성원 데이터
+# SchoolMember.yaml
+
+# ──────────────────────────────────────────
+#  교수
+# ──────────────────────────────────────────
+- id: "12345"
+  name: "교수test"
+  department: "컴퓨터소프트웨어공학과"
+  role: PROFESSOR
+
+- id: "10001"
+  name: "이종민"
+  department: "컴퓨터소프트웨어공학과"
+  role: PROFESSOR
+
+- id: "10002"
+  name: "김성우"
+  department: "컴퓨터소프트웨어공학과"
+  role: PROFESSOR
+
+- id: "10003"
+  name: "권순각"
+  department: "컴퓨터소프트웨어공학과"
+  role: PROFESSOR
+
+- id: "10004"
+  name: "이중화"
+  department: "컴퓨터소프트웨어공학과"
+  role: PROFESSOR
+
+- id: "10005"
+  name: "권오준"
+  department: "컴퓨터소프트웨어공학과"
+  role: PROFESSOR
+
+- id: "10006"
+  name: "박유현"
+  department: "컴퓨터소프트웨어공학과"
+  role: PROFESSOR
+
+- id: "10007"
+  name: "장희숙"
+  department: "컴퓨터소프트웨어공학과"
+  role: PROFESSOR
+
+- id: "10008"
+  name: "빈기철"
+  department: "컴퓨터소프트웨어공학과"
+  role: PROFESSOR
+
+# ──────────────────────────────────────────
+#  조교 (TA)
+# ──────────────────────────────────────────
+- id: "54321"
+  name: "조교test"
+  department: "컴퓨터소프트웨어공학과"
+  role: TA
+
+- id: "31234"
+  name: "김태양"
+  department: "컴퓨터소프트웨어공학과"
+  role: TA
+
+- id: "34567"
+  name: "이혜진"
+  department: "컴퓨터소프트웨어공학과"
+  role: TA
+
+- id: "31110"
+  name: "박도현"
+  department: "컴퓨터소프트웨어공학과"
+  role: TA
+
+# ──────────────────────────────────────────
+#  학생
+# ──────────────────────────────────────────
+- id: "12345678"
+  name: "학생test"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20223100"
+  name: "임태종"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20223112"
+  name: "김현준"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20223111"
+  name: "이상민"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20223053"
+  name: "손유식"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20223113"
+  name: "김성준"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20253427"
+  name: "박제현"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT    
+
+- id: "20233055"
+  name: "서민지"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT   
+
+- id: "20253559"
+  name: "김다진"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT 
+
+- id: "20221015"
+  name: "정서연"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20221033"
+  name: "오민준"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20221076"
+  name: "한지우"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20221084"
+  name: "윤서희"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20221091"
+  name: "최예준"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20222009"
+  name: "강수빈"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20222031"
+  name: "신동현"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20222058"
+  name: "백지현"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20222074"
+  name: "임준서"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20222096"
+  name: "김나은"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20233001"
+  name: "이준혁"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20233025"
+  name: "박서현"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20233047"
+  name: "장민호"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20233062"
+  name: "조은지"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT
+
+- id: "20233088"
+  name: "류성민"
+  department: "컴퓨터소프트웨어공학과"
+  role: STUDENT

@@ -1,0 +1,2605 @@
+---
+- id: "정보공학관-100호"
+  building: "정보공학관"
+  roomNumber: "100호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-101호"
+  building: "정보공학관"
+  roomNumber: "101호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-102호"
+  building: "정보공학관"
+  roomNumber: "102호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-103호"
+  building: "정보공학관"
+  roomNumber: "103호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-104호"
+  building: "정보공학관"
+  roomNumber: "104호"
+  maxCapacity: 30
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-105호"
+  building: "정보공학관"
+  roomNumber: "105호"
+  maxCapacity: 40
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-106호"
+  building: "정보공학관"
+  roomNumber: "106호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-107호"
+  building: "정보공학관"
+  roomNumber: "107호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-108호"
+  building: "정보공학관"
+  roomNumber: "108호"
+  maxCapacity: 30
+  equipments: []
+  capacity: 30.0
+- id: "정보공학관-109호"
+  building: "정보공학관"
+  roomNumber: "109호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-110호"
+  building: "정보공학관"
+  roomNumber: "110호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-200호"
+  building: "정보공학관"
+  roomNumber: "200호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-201호"
+  building: "정보공학관"
+  roomNumber: "201호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-202호"
+  building: "정보공학관"
+  roomNumber: "202호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-203호"
+  building: "정보공학관"
+  roomNumber: "203호"
+  maxCapacity: 30
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-204호"
+  building: "정보공학관"
+  roomNumber: "204호"
+  maxCapacity: 40
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-205호"
+  building: "정보공학관"
+  roomNumber: "205호"
+  maxCapacity: 50
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-206호"
+  building: "정보공학관"
+  roomNumber: "206호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-207호"
+  building: "정보공학관"
+  roomNumber: "207호"
+  maxCapacity: 30
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-208호"
+  building: "정보공학관"
+  roomNumber: "208호"
+  maxCapacity: 40
+  equipments: []
+  capacity: 40.0
+- id: "정보공학관-209호"
+  building: "정보공학관"
+  roomNumber: "209호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-210호"
+  building: "정보공학관"
+  roomNumber: "210호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-300호"
+  building: "정보공학관"
+  roomNumber: "300호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-301호"
+  building: "정보공학관"
+  roomNumber: "301호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-302호"
+  building: "정보공학관"
+  roomNumber: "302호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-303호"
+  building: "정보공학관"
+  roomNumber: "303호"
+  maxCapacity: 40
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-304호"
+  building: "정보공학관"
+  roomNumber: "304호"
+  maxCapacity: 50
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-305호"
+  building: "정보공학관"
+  roomNumber: "305호"
+  maxCapacity: 60
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-306호"
+  building: "정보공학관"
+  roomNumber: "306호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-307호"
+  building: "정보공학관"
+  roomNumber: "307호"
+  maxCapacity: 40
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-308호"
+  building: "정보공학관"
+  roomNumber: "308호"
+  maxCapacity: 50
+  equipments: []
+  capacity: 50.0
+- id: "정보공학관-309호"
+  building: "정보공학관"
+  roomNumber: "309호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-310호"
+  building: "정보공학관"
+  roomNumber: "310호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-400호"
+  building: "정보공학관"
+  roomNumber: "400호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-401호"
+  building: "정보공학관"
+  roomNumber: "401호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-402호"
+  building: "정보공학관"
+  roomNumber: "402호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-403호"
+  building: "정보공학관"
+  roomNumber: "403호"
+  maxCapacity: 50
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-404호"
+  building: "정보공학관"
+  roomNumber: "404호"
+  maxCapacity: 60
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-405호"
+  building: "정보공학관"
+  roomNumber: "405호"
+  maxCapacity: 30
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-406호"
+  building: "정보공학관"
+  roomNumber: "406호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-407호"
+  building: "정보공학관"
+  roomNumber: "407호"
+  maxCapacity: 50
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-408호"
+  building: "정보공학관"
+  roomNumber: "408호"
+  maxCapacity: 60
+  equipments: []
+  capacity: 60.0
+- id: "정보공학관-409호"
+  building: "정보공학관"
+  roomNumber: "409호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-410호"
+  building: "정보공학관"
+  roomNumber: "410호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-500호"
+  building: "정보공학관"
+  roomNumber: "500호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-501호"
+  building: "정보공학관"
+  roomNumber: "501호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-502호"
+  building: "정보공학관"
+  roomNumber: "502호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-503호"
+  building: "정보공학관"
+  roomNumber: "503호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-504호"
+  building: "정보공학관"
+  roomNumber: "504호"
+  maxCapacity: 30
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-505호"
+  building: "정보공학관"
+  roomNumber: "505호"
+  maxCapacity: 40
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-506호"
+  building: "정보공학관"
+  roomNumber: "506호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-507호"
+  building: "정보공학관"
+  roomNumber: "507호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-508호"
+  building: "정보공학관"
+  roomNumber: "508호"
+  maxCapacity: 30
+  equipments: []
+  capacity: 30.0
+- id: "정보공학관-509호"
+  building: "정보공학관"
+  roomNumber: "509호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-510호"
+  building: "정보공학관"
+  roomNumber: "510호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-600호"
+  building: "정보공학관"
+  roomNumber: "600호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-601호"
+  building: "정보공학관"
+  roomNumber: "601호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-602호"
+  building: "정보공학관"
+  roomNumber: "602호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-603호"
+  building: "정보공학관"
+  roomNumber: "603호"
+  maxCapacity: 30
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-604호"
+  building: "정보공학관"
+  roomNumber: "604호"
+  maxCapacity: 40
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-605호"
+  building: "정보공학관"
+  roomNumber: "605호"
+  maxCapacity: 50
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-606호"
+  building: "정보공학관"
+  roomNumber: "606호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-607호"
+  building: "정보공학관"
+  roomNumber: "607호"
+  maxCapacity: 30
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-608호"
+  building: "정보공학관"
+  roomNumber: "608호"
+  maxCapacity: 40
+  equipments: []
+  capacity: 40.0
+- id: "정보공학관-609호"
+  building: "정보공학관"
+  roomNumber: "609호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-610호"
+  building: "정보공학관"
+  roomNumber: "610호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-700호"
+  building: "정보공학관"
+  roomNumber: "700호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-701호"
+  building: "정보공학관"
+  roomNumber: "701호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-702호"
+  building: "정보공학관"
+  roomNumber: "702호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-703호"
+  building: "정보공학관"
+  roomNumber: "703호"
+  maxCapacity: 40
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-704호"
+  building: "정보공학관"
+  roomNumber: "704호"
+  maxCapacity: 50
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-705호"
+  building: "정보공학관"
+  roomNumber: "705호"
+  maxCapacity: 60
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-706호"
+  building: "정보공학관"
+  roomNumber: "706호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-707호"
+  building: "정보공학관"
+  roomNumber: "707호"
+  maxCapacity: 40
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-708호"
+  building: "정보공학관"
+  roomNumber: "708호"
+  maxCapacity: 50
+  equipments: []
+  capacity: 50.0
+- id: "정보공학관-709호"
+  building: "정보공학관"
+  roomNumber: "709호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-710호"
+  building: "정보공학관"
+  roomNumber: "710호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-800호"
+  building: "정보공학관"
+  roomNumber: "800호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-801호"
+  building: "정보공학관"
+  roomNumber: "801호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-802호"
+  building: "정보공학관"
+  roomNumber: "802호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-803호"
+  building: "정보공학관"
+  roomNumber: "803호"
+  maxCapacity: 50
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-804호"
+  building: "정보공학관"
+  roomNumber: "804호"
+  maxCapacity: 60
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-805호"
+  building: "정보공학관"
+  roomNumber: "805호"
+  maxCapacity: 30
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-806호"
+  building: "정보공학관"
+  roomNumber: "806호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-807호"
+  building: "정보공학관"
+  roomNumber: "807호"
+  maxCapacity: 50
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-808호"
+  building: "정보공학관"
+  roomNumber: "808호"
+  maxCapacity: 60
+  equipments: []
+  capacity: 60.0
+- id: "정보공학관-809호"
+  building: "정보공학관"
+  roomNumber: "809호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-810호"
+  building: "정보공학관"
+  roomNumber: "810호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-900호"
+  building: "정보공학관"
+  roomNumber: "900호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-901호"
+  building: "정보공학관"
+  roomNumber: "901호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-902호"
+  building: "정보공학관"
+  roomNumber: "902호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-903호"
+  building: "정보공학관"
+  roomNumber: "903호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-904호"
+  building: "정보공학관"
+  roomNumber: "904호"
+  maxCapacity: 30
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-905호"
+  building: "정보공학관"
+  roomNumber: "905호"
+  maxCapacity: 40
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-906호"
+  building: "정보공학관"
+  roomNumber: "906호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-907호"
+  building: "정보공학관"
+  roomNumber: "907호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "정보공학관-908호"
+  building: "정보공학관"
+  roomNumber: "908호"
+  maxCapacity: 30
+  equipments: []
+  capacity: 30.0
+- id: "정보공학관-909호"
+  building: "정보공학관"
+  roomNumber: "909호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "정보공학관-910호"
+  building: "정보공학관"
+  roomNumber: "910호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-100호"
+  building: "산학협력관"
+  roomNumber: "100호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-101호"
+  building: "산학협력관"
+  roomNumber: "101호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-102호"
+  building: "산학협력관"
+  roomNumber: "102호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-103호"
+  building: "산학협력관"
+  roomNumber: "103호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-104호"
+  building: "산학협력관"
+  roomNumber: "104호"
+  maxCapacity: 30
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-105호"
+  building: "산학협력관"
+  roomNumber: "105호"
+  maxCapacity: 40
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-106호"
+  building: "산학협력관"
+  roomNumber: "106호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-107호"
+  building: "산학협력관"
+  roomNumber: "107호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-108호"
+  building: "산학협력관"
+  roomNumber: "108호"
+  maxCapacity: 30
+  equipments: []
+  capacity: 30.0
+- id: "산학협력관-109호"
+  building: "산학협력관"
+  roomNumber: "109호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-110호"
+  building: "산학협력관"
+  roomNumber: "110호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-200호"
+  building: "산학협력관"
+  roomNumber: "200호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-201호"
+  building: "산학협력관"
+  roomNumber: "201호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-202호"
+  building: "산학협력관"
+  roomNumber: "202호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-203호"
+  building: "산학협력관"
+  roomNumber: "203호"
+  maxCapacity: 30
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-204호"
+  building: "산학협력관"
+  roomNumber: "204호"
+  maxCapacity: 40
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-205호"
+  building: "산학협력관"
+  roomNumber: "205호"
+  maxCapacity: 50
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-206호"
+  building: "산학협력관"
+  roomNumber: "206호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-207호"
+  building: "산학협력관"
+  roomNumber: "207호"
+  maxCapacity: 30
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-208호"
+  building: "산학협력관"
+  roomNumber: "208호"
+  maxCapacity: 40
+  equipments: []
+  capacity: 40.0
+- id: "산학협력관-209호"
+  building: "산학협력관"
+  roomNumber: "209호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-210호"
+  building: "산학협력관"
+  roomNumber: "210호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-300호"
+  building: "산학협력관"
+  roomNumber: "300호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-301호"
+  building: "산학협력관"
+  roomNumber: "301호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-302호"
+  building: "산학협력관"
+  roomNumber: "302호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-303호"
+  building: "산학협력관"
+  roomNumber: "303호"
+  maxCapacity: 40
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-304호"
+  building: "산학협력관"
+  roomNumber: "304호"
+  maxCapacity: 50
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-305호"
+  building: "산학협력관"
+  roomNumber: "305호"
+  maxCapacity: 60
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-306호"
+  building: "산학협력관"
+  roomNumber: "306호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-307호"
+  building: "산학협력관"
+  roomNumber: "307호"
+  maxCapacity: 40
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-308호"
+  building: "산학협력관"
+  roomNumber: "308호"
+  maxCapacity: 50
+  equipments: []
+  capacity: 50.0
+- id: "산학협력관-309호"
+  building: "산학협력관"
+  roomNumber: "309호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-310호"
+  building: "산학협력관"
+  roomNumber: "310호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-400호"
+  building: "산학협력관"
+  roomNumber: "400호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-401호"
+  building: "산학협력관"
+  roomNumber: "401호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-402호"
+  building: "산학협력관"
+  roomNumber: "402호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-403호"
+  building: "산학협력관"
+  roomNumber: "403호"
+  maxCapacity: 50
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-404호"
+  building: "산학협력관"
+  roomNumber: "404호"
+  maxCapacity: 60
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-405호"
+  building: "산학협력관"
+  roomNumber: "405호"
+  maxCapacity: 30
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-406호"
+  building: "산학협력관"
+  roomNumber: "406호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-407호"
+  building: "산학협력관"
+  roomNumber: "407호"
+  maxCapacity: 50
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-408호"
+  building: "산학협력관"
+  roomNumber: "408호"
+  maxCapacity: 60
+  equipments: []
+  capacity: 60.0
+- id: "산학협력관-409호"
+  building: "산학협력관"
+  roomNumber: "409호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-410호"
+  building: "산학협력관"
+  roomNumber: "410호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-500호"
+  building: "산학협력관"
+  roomNumber: "500호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-501호"
+  building: "산학협력관"
+  roomNumber: "501호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-502호"
+  building: "산학협력관"
+  roomNumber: "502호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-503호"
+  building: "산학협력관"
+  roomNumber: "503호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-504호"
+  building: "산학협력관"
+  roomNumber: "504호"
+  maxCapacity: 30
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-505호"
+  building: "산학협력관"
+  roomNumber: "505호"
+  maxCapacity: 40
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-506호"
+  building: "산학협력관"
+  roomNumber: "506호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-507호"
+  building: "산학협력관"
+  roomNumber: "507호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-508호"
+  building: "산학협력관"
+  roomNumber: "508호"
+  maxCapacity: 30
+  equipments: []
+  capacity: 30.0
+- id: "산학협력관-509호"
+  building: "산학협력관"
+  roomNumber: "509호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-510호"
+  building: "산학협력관"
+  roomNumber: "510호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-600호"
+  building: "산학협력관"
+  roomNumber: "600호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-601호"
+  building: "산학협력관"
+  roomNumber: "601호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-602호"
+  building: "산학협력관"
+  roomNumber: "602호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-603호"
+  building: "산학협력관"
+  roomNumber: "603호"
+  maxCapacity: 30
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-604호"
+  building: "산학협력관"
+  roomNumber: "604호"
+  maxCapacity: 40
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-605호"
+  building: "산학협력관"
+  roomNumber: "605호"
+  maxCapacity: 50
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-606호"
+  building: "산학협력관"
+  roomNumber: "606호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-607호"
+  building: "산학협력관"
+  roomNumber: "607호"
+  maxCapacity: 30
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-608호"
+  building: "산학협력관"
+  roomNumber: "608호"
+  maxCapacity: 40
+  equipments: []
+  capacity: 40.0
+- id: "산학협력관-609호"
+  building: "산학협력관"
+  roomNumber: "609호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-610호"
+  building: "산학협력관"
+  roomNumber: "610호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-700호"
+  building: "산학협력관"
+  roomNumber: "700호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-701호"
+  building: "산학협력관"
+  roomNumber: "701호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-702호"
+  building: "산학협력관"
+  roomNumber: "702호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-703호"
+  building: "산학협력관"
+  roomNumber: "703호"
+  maxCapacity: 40
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-704호"
+  building: "산학협력관"
+  roomNumber: "704호"
+  maxCapacity: 50
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-705호"
+  building: "산학협력관"
+  roomNumber: "705호"
+  maxCapacity: 60
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-706호"
+  building: "산학협력관"
+  roomNumber: "706호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-707호"
+  building: "산학협력관"
+  roomNumber: "707호"
+  maxCapacity: 40
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-708호"
+  building: "산학협력관"
+  roomNumber: "708호"
+  maxCapacity: 50
+  equipments: []
+  capacity: 50.0
+- id: "산학협력관-709호"
+  building: "산학협력관"
+  roomNumber: "709호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-710호"
+  building: "산학협력관"
+  roomNumber: "710호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-800호"
+  building: "산학협력관"
+  roomNumber: "800호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-801호"
+  building: "산학협력관"
+  roomNumber: "801호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-802호"
+  building: "산학협력관"
+  roomNumber: "802호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-803호"
+  building: "산학협력관"
+  roomNumber: "803호"
+  maxCapacity: 50
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-804호"
+  building: "산학협력관"
+  roomNumber: "804호"
+  maxCapacity: 60
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "산학협력관-805호"
+  building: "산학협력관"
+  roomNumber: "805호"
+  maxCapacity: 30
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-806호"
+  building: "산학협력관"
+  roomNumber: "806호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "산학협력관-807호"
+  building: "산학협력관"
+  roomNumber: "807호"
+  maxCapacity: 50
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "산학협력관-808호"
+  building: "산학협력관"
+  roomNumber: "808호"
+  maxCapacity: 60
+  equipments: []
+  capacity: 60.0
+- id: "산학협력관-809호"
+  building: "산학협력관"
+  roomNumber: "809호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "산학협력관-810호"
+  building: "산학협력관"
+  roomNumber: "810호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-100호"
+  building: "창의관"
+  roomNumber: "100호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-101호"
+  building: "창의관"
+  roomNumber: "101호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-102호"
+  building: "창의관"
+  roomNumber: "102호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-103호"
+  building: "창의관"
+  roomNumber: "103호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-104호"
+  building: "창의관"
+  roomNumber: "104호"
+  maxCapacity: 30
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-105호"
+  building: "창의관"
+  roomNumber: "105호"
+  maxCapacity: 40
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-106호"
+  building: "창의관"
+  roomNumber: "106호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-107호"
+  building: "창의관"
+  roomNumber: "107호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-108호"
+  building: "창의관"
+  roomNumber: "108호"
+  maxCapacity: 30
+  equipments: []
+  capacity: 30.0
+- id: "창의관-109호"
+  building: "창의관"
+  roomNumber: "109호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-110호"
+  building: "창의관"
+  roomNumber: "110호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-200호"
+  building: "창의관"
+  roomNumber: "200호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-201호"
+  building: "창의관"
+  roomNumber: "201호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-202호"
+  building: "창의관"
+  roomNumber: "202호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-203호"
+  building: "창의관"
+  roomNumber: "203호"
+  maxCapacity: 30
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-204호"
+  building: "창의관"
+  roomNumber: "204호"
+  maxCapacity: 40
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-205호"
+  building: "창의관"
+  roomNumber: "205호"
+  maxCapacity: 50
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-206호"
+  building: "창의관"
+  roomNumber: "206호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-207호"
+  building: "창의관"
+  roomNumber: "207호"
+  maxCapacity: 30
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-208호"
+  building: "창의관"
+  roomNumber: "208호"
+  maxCapacity: 40
+  equipments: []
+  capacity: 40.0
+- id: "창의관-209호"
+  building: "창의관"
+  roomNumber: "209호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-210호"
+  building: "창의관"
+  roomNumber: "210호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-300호"
+  building: "창의관"
+  roomNumber: "300호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-301호"
+  building: "창의관"
+  roomNumber: "301호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-302호"
+  building: "창의관"
+  roomNumber: "302호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-303호"
+  building: "창의관"
+  roomNumber: "303호"
+  maxCapacity: 40
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-304호"
+  building: "창의관"
+  roomNumber: "304호"
+  maxCapacity: 50
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-305호"
+  building: "창의관"
+  roomNumber: "305호"
+  maxCapacity: 60
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-306호"
+  building: "창의관"
+  roomNumber: "306호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-307호"
+  building: "창의관"
+  roomNumber: "307호"
+  maxCapacity: 40
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-308호"
+  building: "창의관"
+  roomNumber: "308호"
+  maxCapacity: 50
+  equipments: []
+  capacity: 50.0
+- id: "창의관-309호"
+  building: "창의관"
+  roomNumber: "309호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-310호"
+  building: "창의관"
+  roomNumber: "310호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-400호"
+  building: "창의관"
+  roomNumber: "400호"
+  maxCapacity: 60
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-401호"
+  building: "창의관"
+  roomNumber: "401호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-402호"
+  building: "창의관"
+  roomNumber: "402호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-403호"
+  building: "창의관"
+  roomNumber: "403호"
+  maxCapacity: 50
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-404호"
+  building: "창의관"
+  roomNumber: "404호"
+  maxCapacity: 60
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-405호"
+  building: "창의관"
+  roomNumber: "405호"
+  maxCapacity: 30
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-406호"
+  building: "창의관"
+  roomNumber: "406호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-407호"
+  building: "창의관"
+  roomNumber: "407호"
+  maxCapacity: 50
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-408호"
+  building: "창의관"
+  roomNumber: "408호"
+  maxCapacity: 60
+  equipments: []
+  capacity: 60.0
+- id: "창의관-409호"
+  building: "창의관"
+  roomNumber: "409호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-410호"
+  building: "창의관"
+  roomNumber: "410호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-500호"
+  building: "창의관"
+  roomNumber: "500호"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-501호"
+  building: "창의관"
+  roomNumber: "501호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-502호"
+  building: "창의관"
+  roomNumber: "502호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-503호"
+  building: "창의관"
+  roomNumber: "503호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-504호"
+  building: "창의관"
+  roomNumber: "504호"
+  maxCapacity: 30
+  equipments:
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "창의관-505호"
+  building: "창의관"
+  roomNumber: "505호"
+  maxCapacity: 40
+  equipments:
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-506호"
+  building: "창의관"
+  roomNumber: "506호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "창의관-507호"
+  building: "창의관"
+  roomNumber: "507호"
+  maxCapacity: 60
+  equipments:
+  - name: "마이크"
+    quantity: 1
+    broken: false
+  capacity: 60.0
+- id: "창의관-508호"
+  building: "창의관"
+  roomNumber: "508호"
+  maxCapacity: 30
+  equipments: []
+  capacity: 30.0
+- id: "창의관-509호"
+  building: "창의관"
+  roomNumber: "509호"
+  maxCapacity: 40
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "빔 프로젝터"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "창의관-510호"
+  building: "창의관"
+  roomNumber: "510호"
+  maxCapacity: 50
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "TV"
+    quantity: 1
+    broken: false
+  capacity: 50.0
+- id: "정보공학관-101"
+  building: "정보공학관"
+  roomNumber: "101"
+  maxCapacity: 30
+  equipments:
+  - name: "PC"
+    quantity: 1
+    broken: false
+  - name: "Projector"
+    quantity: 1
+    broken: false
+  capacity: 30.0
+- id: "정보공학관-102"
+  building: "정보공학관"
+  roomNumber: "102"
+  maxCapacity: 40
+  equipments:
+  - name: "Projector"
+    quantity: 1
+    broken: false
+  capacity: 40.0
+- id: "상영관-201"
+  building: "상영관"
+  roomNumber: "201"
+  maxCapacity: 100
+  equipments:
+  - name: "Beam Projector"
+    quantity: 2
+    broken: false
+  capacity: 100.0

@@ -1,0 +1,307 @@
+---
+- reservationId: "RES-12652A64"
+  classroomId: "정보공학관 100호"
+  applicantId: "12345678"
+  applicantRole: "STUDENT"
+  date: "2026-06-03"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 2
+  - 13
+  - 26
+  - 53
+  - 641207300
+  status: "REJECTED"
+- reservationId: "RES-0B45543D"
+  classroomId: "정보공학관 100호"
+  applicantId: "12345678"
+  applicantRole: "STUDENT"
+  date: "2026-06-04"
+  timeSlot: "11:00-12:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 3
+  - 20
+  - 17
+  - 37
+  - 618226700
+  status: "APPROVED"
+- reservationId: "RES-30AC8301"
+  classroomId: "정보공학관 101호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 10
+  - 52
+  - 21
+  - 683347100
+  status: "REJECTED"
+- reservationId: "RES-180A26E8"
+  classroomId: "정보공학관 101호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 10
+  - 52
+  - 43
+  - 219086500
+  status: "REJECTED"
+- reservationId: "RES-25238D0D"
+  classroomId: "정보공학관 101호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 10
+  - 52
+  - 55
+  - 976295900
+  status: "REJECTED"
+- reservationId: "RES-17594879"
+  classroomId: "정보공학관 101호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 10
+  - 53
+  - 10
+  - 594458000
+  status: "REJECTED"
+- reservationId: "RES-FDC6CF1F"
+  classroomId: "정보공학관 109호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 10
+  - 53
+  - 25
+  - 704268900
+  status: "REJECTED"
+- reservationId: "RES-456AB2C5"
+  classroomId: "정보공학관 102호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 11
+  - 26
+  - 54
+  - 933682000
+  status: "PENDING"
+- reservationId: "RES-FF84C7AF"
+  classroomId: "정보공학관 103호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 11
+  - 26
+  - 57
+  - 440170300
+  status: "PENDING"
+- reservationId: "RES-0D0E8D3C"
+  classroomId: "정보공학관 104호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 11
+  - 26
+  - 59
+  - 703311600
+  status: "PENDING"
+- reservationId: "RES-D4751849"
+  classroomId: "정보공학관 105호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 11
+  - 27
+  - 2
+  - 72089500
+  status: "PENDING"
+- reservationId: "RES-A3A239AD"
+  classroomId: "정보공학관 100호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 10
+  - 22
+  - 32
+  - 463923500
+  status: "REJECTED"
+- reservationId: "RES-E2FFA178"
+  classroomId: "정보공학관 100호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-06"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 12
+  - 17
+  - 40
+  - 862103900
+  status: "PENDING"
+- reservationId: "RES-05EAF68C"
+  classroomId: "정보공학관 100호"
+  applicantId: "12345"
+  applicantRole: "PROFESSOR"
+  date: "2026-06-05"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 13
+  - 4
+  - 5
+  - 89443100
+  status: "APPROVED"
+- reservationId: "RES-BA28C3F6"
+  classroomId: "정보공학관 100호"
+  applicantId: "12345"
+  applicantRole: "PROFESSOR"
+  date: "2026-06-05"
+  timeSlot: "17:00-20:00"
+  purpose: "보강"
+  attendeeCount: 1
+  createdAt:
+  - 2026
+  - 6
+  - 5
+  - 13
+  - 4
+  - 22
+  - 100629900
+  status: "APPROVED"
+- reservationId: "RES-65F6E5D2"
+  classroomId: "정보공학관 100호"
+  applicantId: "12345"
+  applicantRole: "PROFESSOR"
+  date: "2026-06-06"
+  timeSlot: "17:00-19:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 6
+  - 16
+  - 1
+  - 40
+  - 452249100
+  status: "REJECTED"
+- reservationId: "RES-65B009C2"
+  classroomId: "정보공학관 100호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-07"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 4
+  createdAt:
+  - 2026
+  - 6
+  - 6
+  - 16
+  - 0
+  - 8
+  - 582520400
+  status: "REJECTED"
+- reservationId: "RES-ACBEE9DB"
+  classroomId: "정보공학관 100호"
+  applicantId: "20223100"
+  applicantRole: "STUDENT"
+  date: "2026-06-07"
+  timeSlot: "09:00-10:00"
+  purpose: "학습 세미나"
+  attendeeCount: 15
+  createdAt:
+  - 2026
+  - 6
+  - 6
+  - 16
+  - 2
+  - 30
+  - 154274800
+  status: "REJECTED"

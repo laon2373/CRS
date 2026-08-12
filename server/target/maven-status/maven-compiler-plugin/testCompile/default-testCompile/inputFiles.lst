@@ -1,0 +1,14 @@
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\network\ClientSessionTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\persistence\BackupRecoveryIntegrationTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\persistence\SearchRoomTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\persistence\YamlFileHandlerTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\persistence\YamlReservationRepositoryTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\persistence\YamlSchoolMemberRepositoryTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\service\auth\AuthServiceTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\service\auth\SignUpValidatorTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\service\reservation\ProfessorReservationTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\service\reservation\ReservationApprovalTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\service\reservation\ReservationForcedCancelIntegrationTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\service\reservation\StudentReservationTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\service\reservation\TimetableManagementTest.java
+C:\GitHub\ClassroomReservationSystem\server\src\test\java\kr\ac\deu\cse\crs\server\util\SecurityUtilTest.java
